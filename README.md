@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**akki-exe/akki-exe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Akhilesh Kamble 👋
 
-Here are some ideas to get you started:
+### Software Engineer | Cloud & AI Developer | Electronics Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineer at TCS, interested in building
+scalable applications, AI-powered systems, and cloud-native
+solutions.
+
+I enjoy working at the intersection of software engineering,
+artificial intelligence, and cloud technologies.
+
+### Technical Skills
+
+- **Languages:** Python, SQL
+- **Cloud:** Microsoft Azure, Microsoft Fabric
+- **AI/ML:** Azure AI, RAG, LangChain, Azure OpenAI
+- **Backend:** FastAPI, REST APIs
+- **Tools:** Git, GitHub, Linux, VS Code
+
+### Featured Projects
+
+- **AI Trade Intelligence Pro**
+  - Hybrid rule-based trading intelligence and paper-trading system.
+- **Supply Chain Copilot**
+  - AI-powered RAG application using LangChain and Azure OpenAI.
+- **Process Digital Twin**
+  - IoT-driven robotic arm execution monitoring using Azure
+    Stream Analytics and Microsoft Fabric.
+
+### Certifications & Learning
+
+- Microsoft Azure AI Fundamentals preparation/completion
+- Developing AI Applications and Agents on Azure
+
+### Connect With Me
+
+- GitHub: https://github.com/akki-exe
