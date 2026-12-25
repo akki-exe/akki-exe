@@ -1,46 +1,33 @@
+# Akhilesh Kamble
 
-# Hi, I'm Akhilesh Kamble 👋
+### Software Engineer | AI & Cloud Engineering
 
-### Software Engineer | Cloud & AI Developer | Electronics Engineer
+Software Engineer at **TCS**, working across software development, cloud technologies, and AI-oriented engineering.
 
-I'm a Software Engineer at TCS, interested in building
-scalable applications, AI-powered systems, and cloud-native
-solutions.
+I am interested in building practical software systems, developing AI-powered applications, and exploring cloud-native architectures.
 
-I enjoy working at the intersection of software engineering,
-artificial intelligence, and cloud technologies.
-
-### Technical Skills
+## Technical Skills
 
 - **Languages:** Python, SQL
-- **Cloud:** Microsoft Azure, Microsoft Fabric
-- **AI/ML:** Azure AI, RAG, LangChain, Azure OpenAI
 - **Backend:** FastAPI, REST APIs
-- **Tools:** Git, GitHub, Linux, VS Code
-
-### Featured Projects
-
-- **AI Trade Intelligence Pro**
-  - Hybrid rule-based trading intelligence and paper-trading system.
-- **Supply Chain Copilot**
-  - AI-powered RAG application using LangChain and Azure OpenAI.
-- **Process Digital Twin**
-  - IoT-driven robotic arm execution monitoring using Azure
-    Stream Analytics and Microsoft Fabric.
+- **AI & LLMs:** Azure OpenAI, LangChain, Retrieval-Augmented Generation (RAG)
+- **Cloud & Data:** Microsoft Azure, Microsoft Fabric, Azure Blob Storage, Azure AI Search
+- **Tools:** Git, Linux, Unix
 
 ## Certifications
 
-| Certification | Earned On | Status |
-|---|---|---|
-| [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials/certification/azure-ai-fundamentals) | December 25, 2026 | Active |
-| [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials/certification/azure-fundamentals) | February 10, 2026 | Active |
+- [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials/certification/azure-ai-fundamentals) — December 2026
+- [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials/certification/azure-fundamentals) — February 2026
 
-**Microsoft Credentials:** [Verify my certifications](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials/certifications)
+## Current Interests
 
+- AI application development and intelligent agents
+- RAG systems and enterprise AI solutions
+- Cloud architecture and Microsoft Fabric
+- Backend engineering and scalable APIs
 
-- Microsoft Azure AI Fundamentals preparation/completion
-- Developing AI Applications and Agents on Azure
+## Connect
 
-### Connect With Me
+- [GitHub](https://github.com/akki-exe)
+- [Microsoft Learn Credentials](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials)
 
-- GitHub: https://github.com/akki-exe
