@@ -28,7 +28,15 @@ artificial intelligence, and cloud technologies.
   - IoT-driven robotic arm execution monitoring using Azure
     Stream Analytics and Microsoft Fabric.
 
-### Certifications & Learning
+## Certifications
+
+| Certification | Earned On | Status |
+|---|---|---|
+| [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials/certification/azure-ai-fundamentals) | December 25, 2026 | Active |
+| [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials/certification/azure-fundamentals) | February 10, 2026 | Active |
+
+**Microsoft Credentials:** [Verify my certifications](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials/certifications)
+
 
 - Microsoft Azure AI Fundamentals preparation/completion
 - Developing AI Applications and Agents on Azure
