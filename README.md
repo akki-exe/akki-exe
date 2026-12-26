@@ -29,5 +29,6 @@ I am interested in building practical software systems, developing AI-powered ap
 ## Connect
 
 - [GitHub](https://github.com/akki-exe)
+- [LinkedIn](https://www.linkedin.com/in/akhilesh-kamble-901846204/)
 - [Microsoft Learn Credentials](https://learn.microsoft.com/en-us/users/akhileshkamble-6118/credentials)
 
